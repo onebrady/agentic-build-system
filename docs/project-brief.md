@@ -1,0 +1,1 @@
+﻿This project is dedicated to developing a fully optimized agentic coding workflow where ChatGPT handles structured planning and Cursor executes code changes. The goal is to maximize coding agent performance, maintain tight context discipline, and deliver small, high-quality PRs with minimal cost and turnaround time.
